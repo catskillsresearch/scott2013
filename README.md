@@ -1,4 +1,5 @@
 [![Agda](https://img.shields.io/github/actions/workflow/status/catskillsresearch/scott2013/build.yml?label=Agda)](https://github.com/catskillsresearch/scott2013/actions/workflows/build.yml)
+[![HAL.science hal-05776306v1](https://img.shields.io/badge/HAL.science-hal--05776306v1-0f766e.svg)](https://hal.science/hal-05776306)
 
 # scott2013
 
